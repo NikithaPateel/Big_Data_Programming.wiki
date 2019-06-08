@@ -3,9 +3,10 @@
 **Problem statement 1**
 
 1.Counting the frequency of words in the given input with MapReduce algorithm
+Code:
 Mapper Class
 
-https://github.com/NikithaPateel/Big_Data_Programming/blob/master/ICP_2/output/word_mapper.JPG
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/ICP_2/output/word_mapper.JPG)
 
 Reduce Class
 
@@ -71,6 +72,6 @@ Driver Class
 
 Features: Tools: eclipse,cloudera
 
-**References: **
+**References:**
 * https://www.youtube.com/watch?v=Cz9TaunsRPQ
 * https://gist.github.com/kzk/712029/9d0833aac03b23ec226e034d98f5871d9580724edfs
