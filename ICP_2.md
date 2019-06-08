@@ -2,8 +2,10 @@
 
 **Problem statement 1**
 
-1.Counting the frequency of words in the given input with MapReduce algorithm
+Counting the frequency of words in the given input with MapReduce algorithm
+
 Code:
+
 Mapper Class
 
 ![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/ICP_2/output/word_mapper.JPG)
@@ -35,7 +37,7 @@ Driver Class
 ![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/ICP_2/output/word_2.JPG)
 
 ### Problem statement 2:
-Counting the frequency of odd number and even numbers in the given input with MapReduce algorithm? 3.Bonus points: Using use case 1 Count the frequency of characters in the given input with MapReduce algorithm?
+Counting the frequency of odd number and even numbers in the given input with MapReduce algorithm
 
 **Code**
 Mapper Class
