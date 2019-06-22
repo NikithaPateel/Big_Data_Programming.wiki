@@ -154,6 +154,74 @@ select count(*),publisher from super_hero group by publisher;
 ![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/3/q10.JPG)
 
 **4.Creating Solr collection**
+Creating solr collection and editing schema.
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/edi_schema.JPG)
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/schema.JPG)
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/create_collection.JPG)
+
+**Query 1:**
+
+Finding the Male count:
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/male_count.JPG)
+
+**Query 2:**
+
+Details of the Female super heroes
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/Female.JPG)
+
+**Query 3:**
+
+Female super heroes published by Marvel and height in descending order
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/female_height_desc.JPG)
+
+**Query 4:**
+
+Count of Female super heroes
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/female_cpunt.JPG)
+
+**Query 5:**
+
+Facet query with Publisher
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/facet_query_with_publisher.JPG)
+
+**Query 6:**
+
+Gender Female with alignment good
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/gender_alignment.JPG)
+
+
+**Query 7:**
+
+super hero with bald head
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/superhero_nohair.JPG)
+
+
+**Query 8:**
+
+super hero with vampire race
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/type_vampire.JPG)
+
+**Query 9:**
+
+super hero with weight range between 200-300
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/weight_200_300.JPG)
+
+**Query 10:**
+
+Female with height descending
+
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Lab/Lab%201/Screen%20shots/4/female_height_desc.JPG)
 
 **References:**
 * http://ernie55ernie.github.io/mapreduce/2016/06/30/map-reduce-common-friend.html
