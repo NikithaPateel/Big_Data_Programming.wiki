@@ -7,7 +7,7 @@
 
 **Output:**
 
-![]https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Module2_ICP2/screenshots/output1.JPG
+![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/Module2_ICP2/screenshots/output1.JPG)
 
 Problem Statement 2:
 
