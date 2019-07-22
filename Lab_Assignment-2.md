@@ -3,7 +3,7 @@
 **Mapper:**
 
 Split the input file line by line
-Split the line by ‘->’ format. The left side of the split gives the user name and the right side gives all the friends.
+Split the line by ‘ ’ format. The left side of the split gives the user name and the right side gives all the friends.
 The right split can be further split by space to get a list of friends.
 For each friend f, store the key as sorted (user, f)
 The mapper program will output (key, value) where value is the original list of friends from the right split.
