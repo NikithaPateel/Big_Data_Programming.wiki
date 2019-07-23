@@ -121,6 +121,8 @@ Dataset - Fifa World cup
 
 ![](https://github.com/NikithaPateel/Big_Data_Programming/blob/master/bdp/mod2_lab2/screenshots/task2/o15.JPG)
 
+DataFrames provide a more user-friendly API than RDDs.
+
 **Problem Statement 3 - Spark Streaming**
 
 * streaming Twitter data using Spark package Twitter.utils, which contains all the built-in functions to stream data from Twitter
