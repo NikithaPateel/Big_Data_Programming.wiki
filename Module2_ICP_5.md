@@ -18,7 +18,7 @@
 6.Create vertices
 7.Show some vertices
 
-https://github.com/NikithaPateel/Big_Data_Programming/tree/master/bdp/Module2_ICP5/SparkGraphframe/vertices
+![]( https://github.com/NikithaPateel/Big_Data_Programming/tree/master/bdp/Module2_ICP5/SparkGraphframe/vertices)
 
 8.Show some edges
 
